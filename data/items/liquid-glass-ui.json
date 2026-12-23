@@ -1,0 +1,58 @@
+{
+  "slug": "liquid-glass-ui",
+  "name": {
+    "en": "Liquid Glass UI",
+    "zh": "Liquid Glass UI"
+  },
+  "description": {
+    "en": "WebGL2 liquid glass React components with real refraction and CSS fallbacks.",
+    "zh": "基于 WebGL2 真实光学折射渲染的 React 液态玻璃组件库，支持 shadcn CLI 源码导入与 CSS 自动降级。"
+  },
+  "url": "https://liquidglass.onemorethink.dev/",
+  "repo": "https://github.com/bilalgursen/liquid-glass",
+  "category": "collections",
+  "tags": [
+    "function:animation",
+    "stack:react",
+    "stack:webgl",
+    "stack:tailwind",
+    "stack:shadcn",
+    "stack:typescript",
+    "style:ambient",
+    "style:design-engineer",
+    "scenario:ai-native"
+  ],
+  "screenshot": "liquid-glass-ui.webp",
+  "featured": false,
+  "status": "published",
+  "added": "2026-12-23",
+  "content": {
+    "en": "Liquid Glass UI is an MIT-licensed React component library created by Bilal Gürşen (OneMoreThink) that renders genuine optical refraction and liquid physics with custom WebGL2 GLSL shaders. Rather than relying on flat CSS backdrop-filter approximations, a single shared WebGL2 context draws every glass surface on the page—supporting edge refraction, frosted blur, cursor-aware rim highlights, and gooey droplet merging—into lightweight per-component canvases, pausing the render loop completely when springs settle at rest. Each component maps to a single interaction verb—from buttons, tabs with a traveling magnifying lens, and stretch-and-snap selects to slide-to-confirm tracks, date wheels, and full-page colour-wave transitions (sweepPage)—with keyboard, focus, and ARIA accessibility powered by UI SDK and alert layouts aligned with Apple HIG. Distributed via the shadcn CLI as plain TypeScript and Tailwind CSS files, every component falls back gracefully to clean CSS when WebGL2 is unavailable or reduced motion is enabled, and ships with llms.txt documentation and an AI agent skill.",
+    "zh": "Liquid Glass UI 是由 Bilal Gürşen（OneMoreThink）打造并采用 MIT 协议开源的 React 液态玻璃组件库，通过纯 TypeScript 编写的 WebGL2 GLSL 着色器呈现真实的光学折射与流体物理手感。不同于普通的 CSS backdrop-filter 模糊近似，它在底层仅维护一个全页面共享的 WebGL2 上下文来统一绘制玻璃透镜折射、磨砂散射、随周边色彩与指针变化的高光边缘以及液滴融并效果，再将结果同步至各组件的轻量画布中；且仅在弹簧运动或光标光照变化时触发渲染，静止与离屏状态下完全停帧零开销。整套组件以「一词一交互」划分边界，涵盖液滴融合动作按钮、放大镜滑动标签页、颈部拉伸式下拉菜单、滑动确认轨、鼓轮日期选择器与整页波浪转场函数（sweepPage），并依托 UI SDK 提供完善的键盘导航、焦点管理与遵循 Apple HIG 规范的弹窗结构。组件通过 shadcn CLI 以独立源码形式安装到工程，无 WebGL2 或开启减少动态效果时自动回退至纯 CSS 外观，同时原生配套 llms.txt 文档与 AI 智能体技能。"
+  },
+  "components": [
+    "GlassButton",
+    "GlassActionButton",
+    "GlassTabs",
+    "GlassLens",
+    "GlassBadge",
+    "GlassSlideToConfirm",
+    "GlassCard",
+    "GlassButtonGroup",
+    "GlassDropdownMenu",
+    "GlassPopover",
+    "GlassMenu",
+    "GlassDialog",
+    "GlassAccordion",
+    "GlassToaster",
+    "GlassDateReel",
+    "GlassSearch",
+    "GlassInput",
+    "GlassSelect",
+    "GlassPopup",
+    "RangeSlider",
+    "Switch",
+    "Checkbox",
+    "sweepPage"
+  ]
+}
